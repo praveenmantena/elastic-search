@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: elastic-search
+  elasticsearch:
+    uris: http://localhost:9200
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
